@@ -8,3 +8,30 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Project: large generated artifacts
+cache/
+cache_mini/
+results/
+data/
+*.pt
+*.pth
+
+# HF cache (huge)
+.cache/
+
+# Notebooks output
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+/tmp/*.log
+
